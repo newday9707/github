@@ -15,7 +15,7 @@ import type { Invitation } from "@/types/invitation";
 export const invitation: Invitation = {
   couple: {
     groom: {
-      name: "○○○",
+      name: "한현욱",
       childOrder: "장남",
       father: {
         name: "○○○",
@@ -28,7 +28,7 @@ export const invitation: Invitation = {
       account: { bank: "○○은행", number: "***-***-******" },
     },
     bride: {
-      name: "○○○",
+      name: "이보라",
       childOrder: "장녀",
       father: {
         name: "○○○",
@@ -44,12 +44,12 @@ export const invitation: Invitation = {
 
   ceremony: {
     /* 요일과 오전/오후는 이 값에서 자동으로 파생된다. 직접 적지 않는다. */
-    startsAt: "2026-05-16T12:00:00+09:00",
+    startsAt: "2026-10-03T13:00:00+09:00",
   },
 
   venue: {
-    name: "○○○웨딩홀",
-    hall: "3층 ○○홀",
+    name: "드메르웨딩홀",
+    hall: "르씨엘홀",
     address: "○○시 ○○구 ○○로 000",
     transit: [
       {
