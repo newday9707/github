@@ -15,7 +15,7 @@ import type { Invitation } from "@/types/invitation";
 export const invitation: Invitation = {
   couple: {
     groom: {
-      name: "한현욱",
+      name: "김현욱",
       childOrder: "장남",
       father: {
         name: "○○○",
